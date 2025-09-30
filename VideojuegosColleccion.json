@@ -1,0 +1,23 @@
+[
+   {
+      "Nombre": "The Legend of Zelda: Breath of the Wild",
+      "Plataforma": "Nintendo Switch",
+      "Genero": "Aventura",
+      "Descripcion": "Un mundo abierto lleno de misterios, enemigos y templos por descubrir.",
+      "Imagen": "https://gaming-cdn.com/images/products/2616/orig/the-legend-of-zelda-breath-of-the-wild-switch-juego-nintendo-eshop-europe-cover.jpg?v=1730381682"
+   },
+   {
+      "Nombre": "God of War Ragnarök",
+      "Plataforma": "PlayStation 5",
+      "Genero": "Acción",
+      "Descripcion": "Kratos y Atreus enfrentan el destino en la batalla del fin del mundo.",
+      "Imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/capsule_616x353.jpg?t=1750909504"
+   },
+   {
+      "Nombre": "Minecraft",
+      "Plataforma": "PC / Consolas",
+      "Genero": "Sandbox",
+      "Descripcion": "Un mundo infinito donde puedes construir, explorar y sobrevivir.",
+      "Imagen": "https://xboxwire.thesourcemediaassets.com/sites/4/15YR_Free_Cape-1-7cbcb0739e3df57534ec-9063efed017354d1b1c3.jpg"
+   }
+]
